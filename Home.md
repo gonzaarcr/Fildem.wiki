@@ -1,11 +1,11 @@
 
 ## Purpose
 
-Fildem menu is an app to (try to) bring back the global menu like it was on the Unity Desktop Environment. I think it was a really functional DE, and a lot of people seem to think that. I added the [ability to unmaximize the window from the top panel](https://github.com/gonzaarcr/unmaximize-gnome-ext), a [colorful window switcher](https://github.com/gonzaarcr/unity-like-switcher-gnome-ext) to recognize apps at a glance, and a [better overview](https://extensions.gnome.org/extension/3759/cleaner-overview/), all inspired by Unity
+Fildem menu is an app to (try to) bring back the global menu like it was on the Unity Desktop Environment. I think it was a really functional DE, and a lot of people seem to think that. I added the [ability to unmaximize the window from the top panel](https://github.com/gonzaarcr/unmaximize-gnome-ext), a [colourful window switcher](https://github.com/gonzaarcr/unity-like-switcher-gnome-ext) to recognize apps at a glance, and a [better overview](https://extensions.gnome.org/extension/3759/cleaner-overview/), all inspired by Unity
 
 ## State of the art
 
-Unlickily I don’t know how much this app will live, Gnome has made clear they will [remove support for loadable modules](https://gitlab.com/lestcape/Gnome-Global-AppMenu/-/issues/116). So even though global menus and searchable huds are becoming a trend (Gimp has a menu on the right click and a hud) it seems Gnome devs have made their mind.
+Unluckily I don’t know how much this app will live, Gnome has made clear they will [remove support for loadable modules](https://gitlab.com/lestcape/Gnome-Global-AppMenu/-/issues/116). So even though global menus and searchable huds are becoming a trend (Gimp has a menu on the right click and a hud) it seems Gnome devs have made their mind.
 
 Luckily, a lot of other distros are willing to keep this trend, so maybe there’s a future for this.
 
@@ -15,7 +15,7 @@ Luckily, a lot of other distros are willing to keep this trend, so maybe there�
 
 ## State of the apps
 
-The tracking of the apps that don’t work is made in [this issue](https://github.com/gonzaarcr/Fildem/issues/24). Here is a non extensive list of the most common apps:
+The tracking of the apps that don’t work is being made on [this issue](https://github.com/gonzaarcr/Fildem/issues/24). Here is a non-extensive list of the most common apps:
 
 - Chrome ✓
 - Audacity ✓ — You have to remove `UBUNTU_MENUPROXY=0` from `/usr/share/applications/audacity.desktop`
@@ -32,7 +32,7 @@ The tracking of the apps that don’t work is made in [this issue](https://githu
 
 ## Developer docs
 
-As the future of the project is uncertain, I want to leave here something that will help event if this project stop working: documentation. I think that that was the most challenging of doing this, the “research” which basically was a trial and error on all the possibilities. Is really stressful to develop this way, so I hope this helps with the future developer of similar projects.
+As the future of the project is uncertain, I want to leave here something that will help event if this project stop working: documentation. I think that that was the most challenging of doing this, the “research” which was a trial and error on all the possibilities. Is really stressful to develop this way, so I hope this helps with the future developer of similar projects.
 
 ### DBus
 
