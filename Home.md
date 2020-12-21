@@ -88,6 +88,7 @@ The tracking of the apps that don’t work is being made on [this issue](https:/
 - Viewnior ✓
 - Electron apps ✓
 - Jetbrain IDEs ✗ — There seems to be a bug according to [this](https://youtrack.jetbrains.com/issue/IDEA-169904)
+- SmartGit ✓
 
 ## Developer docs
 
