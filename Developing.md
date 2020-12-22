@@ -30,7 +30,7 @@ A big part of developing is the tools that one used. Those apps or knowledge tha
 
 - [gnomehud](https://github.com/hardpixel/gnome-hud) — the app that seed the question _Can I?_
 - [Gnome-Global-AppMenu](https://gitlab.com/lestcape/Gnome-Global-AppMenu) — A deprecated gnome shell extension that added a global menu
-- Dfeet — app to view and interact with the DBus
+- D-Feet — app to view and interact with the DBus
 - `dbus-send` and `dbus-monitor` — command line tools to send and monitor the bus, respectively
 
 For gnome extensions:
