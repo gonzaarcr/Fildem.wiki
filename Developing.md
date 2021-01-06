@@ -28,7 +28,7 @@ And this is the point when reality strikes. You would think that you just have t
 
 A big part of developing is the tools that one used. Those apps or knowledge that you “wish have known before”. Some projects to read and someone to copy are also always useful. So here are some useful names and links:
 
-- [gnomehud](https://github.com/hardpixel/gnome-hud) — the app that seed the question _Can I?_
+- [gnomehud](https://github.com/hardpixel/gnome-hud) — has a HUD but not a global menu
 - [Gnome-Global-AppMenu](https://gitlab.com/lestcape/Gnome-Global-AppMenu) — A deprecated gnome shell extension that added a global menu
 - D-Feet — app to view and interact with the DBus
 - `dbus-send` and `dbus-monitor` — command line tools to send and monitor the bus, respectively
