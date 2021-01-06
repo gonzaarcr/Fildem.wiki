@@ -18,9 +18,39 @@ The actions that are triggered by each menu are special. They are not just a sim
 
 ### The different menus API
 
-And this is the point when reality strikes. You would think that you just have to do a get and that’s it, but you’d be wrong.
+So, how does one knows the unique dbus address of an app? In the case of Gtk apps and almost any other app, the window has some special properties, among which the `_GTK_UNIQUE_BUS_NAME` has the value that we are looking for. Is possible to get this property through Bamf, a daemon created by canonical to interact with the windows. Since, it’s getting obsolete on Wayland, it was necessary to create a gnome extension to get access to all these variables and to know when the user switches windows. With this address now with need to check in which path the app export its menu, for that we need to check the variables `_GTK_MENUBAR_OBJECT_PATH` and `_GTK_APP_MENU_OBJECT_PATH`. Once we got the dbus object, we get the menus on the interface `org.gtk.Menus` with `Start()`
 
-// TODO service, com.canonical.Register; Qt and Appmenu
+```
+# Getting the menus on a Gtk app
+bus_name = window['_GTK_UNIQUE_BUS_NAME']
+paths = [window['_GTK_MENUBAR_OBJECT_PATH'], window['_GTK_APP_MENU_OBJECT_PATH']]
+for path in paths:
+  if path is None:
+    continue
+  object = self.session.get_object(bus_name, path)
+  iface = dbus.Interface(object, dbus_interface='org.gtk.Menus')
+  menus = iface.Start([x for x in range(1024)])
+```
+
+The process to get the dbus address for Qt apps is different. They register the address and path to a dbus process created for this purpose, called `com.canonical.AppMenu.Registrar`. I think that it can have a different name, but there’s no much documentation about it. We can get the dbus information of the window with its xid through this service (we again need the extension the get the xid on Wayland). To get the menu we need to use the interface `com.canonical.dbusmenu` on the obtained address.
+
+```
+bus_name = 'com.canonical.AppMenu.Registrar'
+bus_path = '/com/canonical/AppMenu/Registrar'
+
+object     = session.get_object(bus_name, bus_path)
+interface  = dbus.Interface(object, bus_name)
+name, path = interface.GetMenuForWindow(self.window.get_xid())
+object     = session.get_object(name, path)
+interface  = dbus.Interface(object, 'com.canonical.dbusmenu')
+menus      = interface.GetLayout(0, -1, dbus.Array(signature="s"))
+```
+
+Keep in mind that even tough I name the process belonging to “Qt” and “Gtk” apps but there’s nothing avoiding an app to use whatever way to export the menus it wants. I use that naming scheme because that is what happen on most cases. And for the rest of apps, they tend to use the Gtk method, but again, I don’t know who choses what method to follow.
+
+### Structure of the menus
+
+// TODO
 
 ### Gnome extensions
 
