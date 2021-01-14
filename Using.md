@@ -88,5 +88,5 @@ The tracking of the apps that don’t work is being made on [this issue](https:/
 - LibreOffice ✓
 - Viewnior ✓
 - Electron apps ✓
-- Jetbrain IDEs ✗ — There seems to be a bug according to [this](https://youtrack.jetbrains.com/issue/IDEA-169904)
+- Jetbrain IDEs ✓ — You have to install the plugin [_JavaFX Runtime for Plugins_](https://plugins.jetbrains.com/plugin/14250-javafx-runtime-for-plugins)
 - SmartGit ✓
