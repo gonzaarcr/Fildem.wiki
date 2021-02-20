@@ -81,7 +81,6 @@ The tracking of the apps that don’t work is being made on [this issue](https:/
 - Firefox/Thunderbird ✗ — The menu is not exported. On Arch there’s a patched version `firefox-appmenu` and `thunderbird-appmenu`
 - Gnome apps ✗ — Most of them doesn’t even have a menu to export, this are the ones that do have:
   - Gedit
-  - Gnome terminal
 - Gimp ✓
 - Sublime text/merge ✓ — Doesn’t work on Wayland
 - Qt apps ✓ — No Qt app work on Manjaro, I still don’t know why. I haven’t tested Qt5 apps, if you know someone (without compiling) please tell me
